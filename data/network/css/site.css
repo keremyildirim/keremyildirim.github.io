@@ -1,0 +1,22 @@
+/* Added for keremyildirim.com: back link, fonts and a phone layout. */
+html, body { font-family: Nunito, "Trebuchet MS", sans-serif; font-size: 14px; line-height: 1.45; color: #2b2a29; }
+.sigma-expand { background-color: #fff; }
+#mainpanel { margin-top: 25px; border-color: #e4dfda; background-color: rgba(255,255,255,0.92); }
+#maintitle { height: auto; margin-bottom: 14px; }
+#maintitle h1 { display: block; font-size: 15px; font-weight: 700; }
+#mainpanel a, #maintitle a, #information a { color: #9a3324; }
+#mainpanel h2 { font-size: 16px; }
+#information { max-width: 460px; line-height: 1.6; }
+#information h2 { font-size: 20px; margin-bottom: 10px; }
+#information p { margin-bottom: 10px; }
+#attributepane { font-size: 13px; }
+@media (max-width: 640px) {
+  #mainpanel { margin: 10px; right: 0; }
+  #mainpanel .col { width: auto; padding: 12px 14px; }
+  #maintitle { margin-bottom: 6px; }
+  #mainpanel .info, #legend { display: none; }
+  #titletext { padding: 2px 0 8px; }
+  #attributeselect .select, #attributeselect .list { width: 226px; }
+  #copyright { left: 12px; right: auto; bottom: 14px; margin: 0; }
+  #developercontainer { display: none; }
+}

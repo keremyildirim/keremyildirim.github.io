@@ -1,0 +1,53 @@
+{
+  "type": "network",
+  "version": "1.0",
+  "data": "data.json",
+  "logo": {
+    "file": "",
+    "link": "../",
+    "text": "Back to Data"
+  },
+  "text": {
+    "more": "<h2>Coup tweets</h2><p>Each dot is a Twitter user, sized by the number of mentions in 747,146 tweets sent from 23 to 26 July 2016. Colors mark clusters of users. Select a dot to see its connections, or choose a cluster from the Group Selector.</p><p>Built with the InteractiveVis template of the Oxford Internet Institute.</p>",
+    "intro": "The 826 Twitter users mentioned most often after the July 2016 coup attempt in Turkey, based on 747,146 tweets from 23 to 26 July 2016.",
+    "title": "Coup tweets"
+  },
+  "legend": {
+    "edgeLabel": "",
+    "colorLabel": "Cluster Groups",
+    "nodeLabel": "Number of mentions"
+  },
+  "features": {
+    "search": false,
+    "groupSelectorAttribute": "Modularity Class",
+    "hoverBehavior": "dim"
+  },
+  "informationPanel": {
+    "groupByEdgeDirection": true,
+    "imageAttribute": false
+  },
+  "sigma": {
+    "drawingProperties": {
+      "defaultEdgeType": "curve",
+      "defaultHoverLabelBGColor": "#002147",
+      "defaultLabelBGColor": "#ddd",
+      "activeFontStyle": "bold",
+      "defaultLabelColor": "#000",
+      "labelThreshold": 10,
+      "defaultLabelHoverColor": "#fff",
+      "fontStyle": "bold",
+      "hoverFontStyle": "bold",
+      "defaultLabelSize": 14
+    },
+    "graphProperties": {
+      "maxEdgeSize": 0.5,
+      "minEdgeSize": 0.2,
+      "minNodeSize": 1,
+      "maxNodeSize": 7
+    },
+    "mouseProperties": {
+      "maxRatio": 20,
+      "minRatio": 0.75
+    }
+  }
+}
